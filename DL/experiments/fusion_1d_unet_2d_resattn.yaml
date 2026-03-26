@@ -1,5 +1,5 @@
 model:
-  name: "intermediate_fusion_segmentation"
+  name: "fusion_gate"
   kwargs:
     num_classes: 10
     target_len: 297
@@ -22,6 +22,7 @@ branches:
     lr: 0.0001
 
 data:
+  x_eeg_path: X_Y_dataset/X_spec_24_03_2026.npy
   x_spec_path: X_Y_dataset/X_spec_24_03_2026.npy
   y_path: X_Y_dataset/Y_24_03_2026.npy
   test_size: 0.2
