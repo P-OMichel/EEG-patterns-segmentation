@@ -1,0 +1,9 @@
+{
+  "model": {
+    "kwargs": {
+      "base_ch": 32,
+      "num_classes": 10
+    },
+    "name": "resattn_aniso_unet_temporal"
+  }
+}
