@@ -1,7 +1,18 @@
-# SpecSeg Refactor (HF-like bundles + model registry)
+# Automatic Segmentation of EEG patterns
 
-## Install
-This is plain Python. You need: numpy, torch, scikit-learn, matplotlib, pyyaml.
+## Overview
+repository contains:
+- app to label EEG recordings based on patterns.
+- neural networks models trained with supervised learning to automatically segment EEG patterns.
+
+Within the app, trained model are loaded to propose via inference a first segmentation. This proposal can be refined manually or directly accepted, allowing for faster labelling or large datasets.
+
+## Inputs
+Based on the model, inputs can be different:
+- 1D time-series of the EEG.
+- 2D spectrogram of the EEG
+- {EEG + spectrogram}
+- {spectrogram + PSD
 
 ## Train
 Edit a config in `experiments/` then run:
